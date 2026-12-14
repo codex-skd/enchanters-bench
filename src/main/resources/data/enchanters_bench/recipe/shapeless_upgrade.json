@@ -1,0 +1,8 @@
+{
+    "type": "minecraft:crafting_shapeless",
+    "ingredients": [
+        "minecraft:enchanting_table",
+        "enchanters_bench:table_upgrade"
+    ],
+    "result": { "id": "enchanters_bench:advanced_table", "count": 1 }
+}
