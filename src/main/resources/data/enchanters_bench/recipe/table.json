@@ -1,0 +1,12 @@
+{
+    "type": "minecraft:crafting_shaped",
+    "pattern": [ "gbg", "oto", "geg" ],
+    "key": {
+        "g": "minecraft:gold_ingot",
+        "b": "minecraft:writable_book",
+        "o": "minecraft:obsidian",
+        "e": "minecraft:ender_eye",
+        "t": "minecraft:enchanting_table"
+    },
+    "result": { "id": "enchanters_bench:advanced_table", "count": 1 }
+}
