@@ -1,0 +1,13 @@
+{
+    "type": "minecraft:crafting_shapeless",
+    "ingredients": [
+        { "item": "minecraft:book" },
+        { "item": "minecraft:writable_book" },
+        { "item": "minecraft:lapis_lazuli" },
+        { "item": "minecraft:lapis_lazuli" },
+        { "item": "minecraft:lapis_lazuli" },
+        { "item": "minecraft:lapis_lazuli" },
+        { "item": "minecraft:lapis_lazuli" }
+    ],
+    "result": { "item": "enchanters_bench:guide_book", "count": 1 }
+}
