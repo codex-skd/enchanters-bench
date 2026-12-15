@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "${mod_id}",
+  "version": "${version}",
+  "name": "${mod_name}",
+  "description": "${mod_description}",
+  "authors": [
+    "Stalking Dragons",
+    "Original Enchanting Plus by Darkhax, lclc98, Xkyouchoux, odininon, GnRSlash"
+  ],
+  "contact": {
+    "homepage": "https://github.com/codex-skd/enchanters-bench",
+    "sources": "https://github.com/codex-skd/enchanters-bench",
+    "issues": "https://github.com/codex-skd/enchanters-bench/issues"
+  },
+  "license": "${mod_license}",
+  "icon": "icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.skd.enchantersbench.EnchantersBench"
+    ],
+    "client": [
+      "com.skd.enchantersbench.EnchantersBenchClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=${loader_version}",
+    "fabric-api": "*",
+    "minecraft": "~${minecraft_version}",
+    "java": ">=25"
+  }
+}
